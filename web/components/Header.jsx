@@ -6,10 +6,10 @@ export default function Header() {
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
         <div className="text-lg font-semibold">Peter Hsu</div>
         <nav className="space-x-4">
-          <Link href="/"><a>Home</a></Link>
-          <Link href="/about"><a>About</a></Link>
-          <Link href="/conditions"><a>Conditions</a></Link>
-          <Link href="/contact"><a className="ml-2 px-3 py-1 bg-blue-600 text-white rounded">Contact</a></Link>
+          <Link href="/">Home</Link>
+          <Link href="/about">About</Link>
+          <Link href="/conditions">Conditions</Link>
+          <Link href="/contact" className="ml-2 px-3 py-1 bg-blue-600 text-white rounded">Contact</Link>
         </nav>
       </div>
     </header>

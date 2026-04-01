@@ -11,8 +11,8 @@ export default function Home() {
           <h1 className="text-4xl font-bold mb-4">Peter Hsu, Private Practice Therapist</h1>
           <p className="text-lg mb-6">Compassionate therapy for anxiety, depression, trauma, and relationships.</p>
           <div className="space-x-3">
-            <Link href="/contact"><a className="px-6 py-3 bg-blue-600 text-white rounded">Contact / Book</a></Link>
-            <Link href="/about"><a className="px-6 py-3 border rounded">Learn more</a></Link>
+                 <Link href="/contact" className="px-6 py-3 bg-blue-600 text-white rounded">Contact / Book</Link>
+                 <Link href="/about" className="px-6 py-3 border rounded">Learn more</Link>
           </div>
         </section>
 
