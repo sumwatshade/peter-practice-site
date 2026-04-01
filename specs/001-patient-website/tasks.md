@@ -40,6 +40,7 @@ description: "Task list for Patient-facing Website feature"
 
 - [ ] T014 [US2] Create `web/pages/about.js` populated from CMS `PractitionerProfile` fields (Who I am, Approach, Logistics, Fees)
 - [ ] T015 [US2] Create `cms/schemas/practitionerProfile.js` and seed initial content in Sanity (or CMS dashboard)
+- [x] T015 [US2] Create `cms/schemas/practitionerProfile.js` and seed initial content in Sanity (or CMS dashboard)
 - [ ] T016 [US2] Add unit and integration tests for `About` content rendering in `web/tests/`
 
 ---
@@ -48,6 +49,7 @@ description: "Task list for Patient-facing Website feature"
 
 - [ ] T017 [US3] Create `web/pages/conditions/index.js` (list) and `web/pages/conditions/[slug].js` (detail) templates; wire to CMS `Condition` documents
 - [ ] T018 [US3] Create `cms/schemas/condition.js` and seed condition pages (Anxiety, Depression, Trauma, Relationships, Stress)
+- [x] T018 [US3] Create `cms/schemas/condition.js` and seed condition pages (Anxiety, Depression, Trauma, Relationships, Stress)
 - [ ] T019 [US3] Implement `web/components/ConditionCard.jsx` and `web/components/ConditionPage.jsx` with CTAs linking to contact/booking
 - [ ] T020 [US3] Add unit tests for condition components and an integration test for condition navigation
 
@@ -56,6 +58,7 @@ description: "Task list for Patient-facing Website feature"
 ## Phase 6: Testimonials, Consent & Editor UX
 
 - [ ] T021 [P] Create `cms/schemas/testimonial.js` and `cms/schemas/consentRecord.js` to store testimonial content and consent metadata
+- [x] T021 [P] Create `cms/schemas/testimonial.js` and `cms/schemas/consentRecord.js` to store testimonial content and consent metadata
 - [ ] T022 [P] Implement `web/components/TestimonialList.jsx` and editorial preview support for testimonials
 - [ ] T023 [P] Write `specs/001-patient-website/quickstart.md` with CMS editor instructions and consent handling process
 
