@@ -24,6 +24,8 @@ GATE: Must pass before Phase 0 research. Required gates (enforced by plan):
 - Coverage: Critical logic should have strong unit coverage; aim for 80-90% where feasible.  
 - Accessibility: Primary flows (landing → about → contact) must pass WCAG AA checks in automated runs.  
 
+Test-First Enforcement (NON-NEGOTIABLE): In line with the project constitution, the development workflow MUST follow a test-first approach. Before implementing a page or component, a developer MUST add failing unit or E2E tests that express the acceptance criteria. CI will validate the red→green test cycle and merging is blocked until tests pass.
+
 If any gate is violated, document justification in `specs/001-patient-website/plan.md` and adjust scope.
 
 ## Project Structure
@@ -61,7 +63,8 @@ T002 Initialize Git, set Netlify build settings (`next build`, `next export` if 
 T003 Integrate Sanity Studio scaffold in `cms/` (or provision a hosted Sanity project).  
 T004 Create CMS schemas for `PractitionerProfile`, `PublicPage`, `Condition`, `Testimonial`, `ConsentRecord`.  
 T005 Implement `lib/cms.js` client to fetch content from Sanity at build time or via ISR.  
-T006 Implement CI configuration: run linters, unit tests, accessibility checks, and build verification.  
+T006 Implement CI configuration early: configure CI to run tests, linters, accessibility checks, and build verification as a gating condition before merging any implementation changes.  
+T006a Define CMS acceptance criteria: editor roles, preview/draft workflow, publish/rollback policy, consent metadata handling, and publishing SLA; document in `specs/001-patient-website/data-model.md` and `quickstart.md`.
 
 Checkpoint: Site builds in CI using sample content from the CMS and primary pages render without errors.
 

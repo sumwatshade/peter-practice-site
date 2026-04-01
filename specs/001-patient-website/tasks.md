@@ -8,6 +8,7 @@ description: "Task list for Patient-facing Website feature"
 
 ## Phase 1: Setup (Shared Infrastructure)
 
+- [ ] T000 [P] **TDD Gate (TEST-FIRST)**: Create failing tests for primary flows/components (landing, about, contact) and E2E skeletons that demonstrate expected failures before implementation begins. These tests MUST be present and failing prior to editing implementation code.
 - [ ] T001 [P] Initialize repository structure and directories: create `web/`, `cms/`, and `specs/001-patient-website/docs/`
 - [ ] T002 [P] Initialize Next.js project in `web/` with TypeScript (optional) and Tailwind config: `web/package.json`, `web/next.config.js`, `web/tailwind.config.js`
 - [ ] T003 Create Netlify configuration and environment scaffolding: `web/netlify.toml`, `web/.netlify/` (if needed)
@@ -20,7 +21,8 @@ description: "Task list for Patient-facing Website feature"
 - [ ] T005 [P] Provision CMS and scaffold Sanity Studio in `cms/` or provision hosted Sanity project (create `cms/schemas/` files)
 - [ ] T006 [P] Implement CMS client and helpers in `web/lib/cms.js` (or `web/lib/cms.ts`) to fetch `PractitionerProfile`, `PublicPage`, `Condition`, `Testimonial` content
 - [ ] T007 [P] Create design tokens and base styles: `web/styles/tokens.css`, `web/styles/globals.css`, update `tailwind.config.js`
-- [ ] T008 Implement CI gates to run tests, lint, and accessibility checks (`.github/workflows/ci.yml`) — MUST pass before merging feature work
+- [ ] T008 Implement CI gates to run tests, lint, and accessibility checks (`.github/workflows/ci.yml`) — MUST pass before merging feature work (CI gating is a Foundational blocker)
+- [ ] T006a Define CMS acceptance criteria: editorial roles, preview/draft workflow, publish/rollback policy, consent metadata handling, and publishing SLA (document in `specs/001-patient-website/data-model.md` and `quickstart.md`)
 
 ---
 
@@ -64,6 +66,7 @@ description: "Task list for Patient-facing Website feature"
 - [ ] T024 [P] Add Cypress E2E tests for primary flow: landing → about → contact (synthetic form submission) in `web/tests/e2e/`
 - [ ] T025 [P] Add accessibility tests using `cypress-axe` and automated axe checks in CI
 - [ ] T026 [P] Add Lighthouse CI config and performance budgets (`.lighthouserc.js`) and tune images/fonts
+ - [ ] T030 [P] Add usability verification for SC-001: moderated 5-user usability check plan and automated synthetic CTA-timing checks (measure time-to-CTA on representative viewports); add results to QA reports and CI artifacts
 
 ---
 
