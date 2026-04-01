@@ -13,6 +13,11 @@ description: "Task list for Patient-facing Website feature"
 - [ ] T002 [P] Initialize Next.js project in `web/` with TypeScript (optional) and Tailwind config: `web/package.json`, `web/next.config.js`, `web/tailwind.config.js`
 - [ ] T003 Create Netlify configuration and environment scaffolding: `web/netlify.toml`, `web/.netlify/` (if needed)
 - [ ] T004 [P] Configure linting, formatting, and basic CI pipeline files: `.eslintrc`, `.prettierrc`, `.github/workflows/ci.yml`
+ - [ ] T001 [P] **TDD Gate (TEST-FIRST)**: Create failing tests for primary flows/components (landing, about, contact) and E2E skeletons that demonstrate expected failures before implementation begins. These tests MUST be present and failing prior to editing implementation code.
+ - [x] T001 [P] Initialize repository structure and directories: create `web/`, `cms/`, and `specs/001-patient-website/docs/`
+ - [x] T002 [P] Initialize Next.js project in `web/` with TypeScript (optional) and Tailwind config: `web/package.json`, `web/next.config.js`, `web/tailwind.config.js`
+ - [x] T003 Create Netlify configuration and environment scaffolding: `web/netlify.toml`, `web/.netlify/` (if needed)
+ - [x] T004 [P] Configure linting, formatting, and basic CI pipeline files: `.eslintrc`, `.prettierrc`, `.github/workflows/ci.yml`
 
 ---
 
