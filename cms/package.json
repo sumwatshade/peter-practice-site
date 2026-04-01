@@ -1,0 +1,21 @@
+{
+  "name": "peter-practice-cms",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "npx sanity@latest start",
+    "build": "npx sanity@latest build",
+    "deploy": "npx sanity@latest deploy"
+  }
+}
+{
+  "name": "peter-practice-cms",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "npx sanity@latest start",
+    "build": "npx sanity@latest build",
+    "deploy": "npx sanity@latest deploy"
+  },
+  "dependencies": {}
+}
